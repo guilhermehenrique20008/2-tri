@@ -6,7 +6,7 @@ criaCartao(
 
 criaCartao(
     'Geografia',
-    'Qual a capital da França?',
+    'Qual a capital da brasil?',
     'A capital da França é Paris'
 )
 
@@ -22,3 +22,14 @@ criaCartao(
     'Oi em ingles é HI (RAI)'
 )
 
+criaCartao(
+    'Programação',
+    'O que é Python?',
+    'O Python é uma linguagem de programação'
+)
+criaCartao(
+    'Programação',
+    'O que é Python?',
+    'O Python é uma linguagem de programação'
+)
+''
